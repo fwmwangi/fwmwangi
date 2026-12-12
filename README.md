@@ -1,26 +1,35 @@
-# Hi there, I'm Francis Wairimu 👋
-### Data Scientist | Business & Revenue Strategist (Telecom, ISPs, Automotive Sales)
+# Hi, I'm Francis Wairimu
 
+### Commercial Data & Operations Analyst | Python • SQL • PySpark • Tableau • Power BI
 
-I am a Data Scientist trained at **Moringa School** with a strong commercial background across **Telecommunications, ISPs, the Automotive sector, and B2B/B2C Sales**. I specialize in translating raw data into actionable business strategies that reduce customer churn, optimize operations, and accelerate revenue growth.
+I hold a **B.Sc. in Mathematics & Physics** and bring **7+ years of frontline commercial and operations leadership** scaling commission-based field agent networks (50+ agents) and recurring-revenue channels across East African telecom and ISP markets.
 
+Today, I pair that commercial instinct with **Python, SQL, PySpark, and executive BI dashboards** to turn raw operational and transactional data into automated reporting, churn insights, and higher-margin decisions.
 
-### 🛠️ Technical Toolkit
-- **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL
-- **Data Visualization:** Power BI / Tableau, Matplotlib, Seaborn, Streamlit
-- **Machine Learning:** Regression, Classification, Customer Segmentation (Clustering), Time-Series Forecasting
-- **Tools:** Git, GitHub, Jupyter Notebooks, PostgreSQL
+---
 
+### Featured Projects
 
-### 🛠️ Current Focus & Project Roadmap
-I am currently building my Data Science portfolio at **Moringa School**, applying **Python, Pandas, NumPy, Matplotlib, and Seaborn** to solve real-world commercial problems in the Kenyan market.
+| Project | Stack | Commercial Focus & Links |
+| :--- | :--- | :--- |
+| **Google Play Store Market Audit & Monetization BI Suite** | PySpark, Pandas, Docker, Tableau | Cleaned & deduplicated 9,659 apps with automated QA assertions; built 2 interactive executive Tableau dashboards. **[Code](https://github.com/fwmwangi/google-play-store-market-entry-analysis)** · **[Live Dashboard](https://public.tableau.com/app/profile/francis.wairimu/viz/GooglePlayStoreMarketEntryIntelligence/MonetizationProductStrategy)** |
+| **Large-Scale Automotive Valuation & Arbitrage Pipeline** | PySpark, SQL, Python, Tableau | Audited 1M+ raw sales records to 918k validated rows; isolated 5,105 high-ROI refurbishment opportunities. **[Code](https://github.com/fwmwangi/automotive-value-arbitrage)** |
+| **Commercial SQL Database & EDA Lab** | SQL (SQLite), Python, Pandas, Seaborn | Multi-table joins, schema audits, and cohort queries across wholesale order and entertainment datasets. **[Code](https://github.com/fwmwangi/sql-summative-lab)** |
+| **Aviation Safety Risk & Fleet Analysis** | Python, Pandas, Matplotlib, Seaborn | Cleaned historical incident records to evaluate fleet risk and operational safety benchmarks. **[Code](https://github.com/fwmwangi/Aviation-Safety-Analysis)** |
 
-**Upcoming Portfolio Capstone Projects:**
-- **Kenyan Used Car Marketplace & Valuation Analytics:** Data-driven market appraisal, inspection-score impact, and inventory pricing optimization for peer-to-peer automotive platforms.
-- **Telecom & ISP Customer Retention Analysis:** Identifying key drivers of subscriber churn and optimizing territory sales performance.
-- **Sales Pipeline & Revenue Forecasting:** Transforming raw sales activity into automated visual dashboards and conversion predictions.
+---
 
+### Technical Toolkit
 
-### 📫 Let's Connect!
-- **LinkedIn:**(https://www.linkedin.com/in/fwairimu)
-- **Email:** [frankonest95@gmail.com]
+* **Data Engineering & Querying:** SQL (SQLite, Complex Joins, Aggregations, Data Audits), Python (Pandas, NumPy), Apache Spark (PySpark), MapReduce (`mrjob`)
+* **BI & Visualization:** Tableau Public, Power BI, Matplotlib, Seaborn, Advanced Excel & Google Sheets Automation
+* **Workflow & Environments:** Docker, Git, GitHub, Jupyter Notebook, VS Code, CRISP-DM, AI-Augmented Analytics
+* **Currently Expanding (Moringa School):** Predictive Modeling, Supervised Machine Learning, and Statistical Analysis
+
+---
+
+### Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/fwairimu](https://www.linkedin.com/in/fwairimu)
+* **Tableau Public:** [public.tableau.com/app/profile/francis.wairimu](https://public.tableau.com/app/profile/francis.wairimu)
+* **Email:** [frankonest95@gmail.com](mailto:frankonest95@gmail.com)
